@@ -9,11 +9,10 @@ Installation
 1. Download and install the _Eclipse IDE for Java Developers_ package from the [Eclipse download page](https://www.eclipse.org/downloads/eclipse-packages/). This basic package provides important tooling like the Java development tools, Git integration and Gradle build integration.
 1. We have to add the C++ development tools to be able to work with the C++ code too:
    1. Start the Eclipse IDE
-   1. Open _Help > Eclipse Marketplace..._
-   1. Type `cdt` in the _Find_ text field
-   1. Click the _Go_ button
-   1. Click the _Install_ button of the _The Complete Eclipse C/C++ IDE_ feature
-   1. Click the _Confirm_ button
+   1. Open _Help > Install New Software..._
+   1. Select the update site of the Simultaneous Release Train, e.g. _Oxygen_
+   1. Select the _C/C++ Development Tools_ feature and click the _Next_ button
+   1. Review the list of features selected for installation and click the _Next_ button
    1. Accept the license and click the _Finish_ button
    1. Wait for the installation to complete and restart the IDE
 
