@@ -27,3 +27,10 @@ Import the source code
    1. Select the branches to clone (usually leave the defaults) and click the _Next_ button
    1. Choose the destination on the local file system and click the _Finish_ button
    1. Wait for the source code download and the repository to appear in the _Git Repositories_ view
+2. Import the project:
+   1. Right-click on the _java-libstorj_ repository and select _Import Projects..._ from the context menu
+   1. Click the _Finish_ button
+   1. Switch to the Java perspective. The _java-libstorj_ project will appear in the _Package Explorer_ view
+3. Configure Gradle:
+   1. Right-click on the _java-libstorj_ project and select _Configure > Add Gradle Nature_ from the context menu
+   1. The project structure will refresh and all compilation errors will disappear
