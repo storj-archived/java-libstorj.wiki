@@ -11,10 +11,10 @@ Installation
    1. Start the Eclipse IDE
    1. Open _Help > Eclipse Marketplace..._
    1. Type `cdt` in the _Find_ text field
-   1. Hit the _Go_ button
-   1. Hit the _Install_ button of the _The Complete Eclipse C/C++ IDE_ feature
-   1. Hit the _Confirm_ button
-   1. Accept the license and hit the _Finish_ button
+   1. Click the _Go_ button
+   1. Click the _Install_ button of the _The Complete Eclipse C/C++ IDE_ feature
+   1. Click the _Confirm_ button
+   1. Accept the license and click the _Finish_ button
    1. Wait for the installation to complete and restart the IDE
 
 Import the source code
