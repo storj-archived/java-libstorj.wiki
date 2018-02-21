@@ -34,3 +34,10 @@ Import the source code
 3. Configure Gradle:
    1. Right-click on the _java-libstorj_ project and select _Configure > Add Gradle Nature_ from the context menu
    1. The project structure will refresh and all compilation errors will disappear
+4. Convert to C++ project:
+   1. Right-click on the _java-libstorj_ project and select _New > Other..._ from the context menu
+   1. Select _C/C++ > Convert to a C/C++ Project (Adds C/C++ Nature)_ and click the _Next_ button
+   1. Select _Shared Library_ under _Project type_
+   1. CLick the _Finish_ button
+   1. Confirm switching to the C/C++ perspective
+   1. The _storj-java.cpp_ file should appear as a C/C++ source file with no compilation errors
