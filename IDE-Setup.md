@@ -19,3 +19,11 @@ Installation
 
 Import the source code
 ----------------------
+1. Clone the Git repository:
+   1. Switch to the Git perspective
+   1. Click on _Clone a Git repository_ in the _Git Repositories_ view
+   1. Enter the URI: https://github.com/Storj/java-libstorj.git
+   1. Click the _Next_ button
+   1. Select the branches to clone (usually leave the defaults) and click the _Next_ button
+   1. Choose the destination on the local file system and click the _Finish_ button
+   1. Wait for the source code download and the repository to appear in the _Git Repositories_ view
