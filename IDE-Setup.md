@@ -1,2 +1,21 @@
 How to Setup Eclipse IDE for Development
 ========================================
+The java-libstorj library is implemented in both Java and C++ code. This page explains how to setup an IDE to develop, debug and test both the Java and C++ code.
+
+The below instructions assume working on the Linux operating system.
+
+Installation
+------------
+1. Download and install the _Eclipse IDE for Java Developers_ package from the [Eclipse download page](https://www.eclipse.org/downloads/eclipse-packages/). This basic package provides important tooling like the Java development tools, Git integration and Gradle build integration.
+1. We have to add the C++ development tools to be able to work with the C++ code too:
+   1. Start the Eclipse IDE
+   1. Open _Help > Eclipse Marketplace..._
+   1. Type `cdt` in the _Find_ text field
+   1. Hit the _Go_ button
+   1. Hit the _Install_ button of the _The Complete Eclipse C/C++ IDE_ feature
+   1. Hit the _Confirm_ button
+   1. Accept the license and hit the _Finish_ button
+   1. Wait for the installation to complete and restart the IDE
+
+Import the source code
+----------------------
